@@ -12,8 +12,8 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 4 | 02-12-2026 | 282A Bit++ | Codeforces | 800 | strings, simulation | 1 | [Solution](./01-basics/bit++_codeforces.cpp) |
 | 5 | 03-12-2026 | 158A Next Round | Codeforces | 800 | arrays, loops, edge cases | 1 | [Solution](./02-arrays/NextRound_codeforces.cpp) |
 | 6 | 04-12-2026 | 50A Domino Piling | Codeforces | 800 | math, implementation | 1 | [Solution](./01-basics/domino_piling_codeforces.cpp) |
-| 7 | — | PracticeA - Welcome to AtCoder | AtCoder | — | input/output, arithmetic | — | [Solution](./01-basics/practiceA_welcometoAtCoder_AtCoder.cpp) |
-| 8 | — | ABC086A - Product | AtCoder | — | math, even/odd | — | [Solution](./01-basics/ABC086A-product_AtCoder.cpp) |
-| 9 | — | ABC081A - Placing Marbles | AtCoder | — | strings, counting | — | [Solution](./01-basics/ABC081A_PlacingMarbles_AtCoder.cpp) |
-| 10 | — | ABC081B - Shift Only | AtCoder | — | arrays, divisibility, minimum | — | [Solution](./02-arrays/ABC081B_ShiftOnly_AtCoder.cpp) |
+| 7 | 30-11-2026 | PracticeA - Welcome to AtCoder | AtCoder | — | input/output, arithmetic | 1 | [Solution](./01-basics/practiceA_welcometoAtCoder_AtCoder.cpp) |
+| 8 | 01-12-2026 | ABC086A - Product | AtCoder | — | math, even/odd | 1 | [Solution](./01-basics/ABC086A-product_AtCoder.cpp) |
+| 9 | 02-12-2026 | ABC081A - Placing Marbles | AtCoder | — | strings, counting | 1 | [Solution](./01-basics/ABC081A_PlacingMarbles_AtCoder.cpp) |
+| 10 | 03-12-2026 | ABC081B - Shift Only | AtCoder | — | arrays, divisibility, minimum | 1 | [Solution](./02-arrays/ABC081B_ShiftOnly_AtCoder.cpp) |
 | 11 | 08-12-2026 | 112A Petya & Strings | Codeforces | 800 | math, implementation | 1 | [Solution](./01-basics/Petya_and_strings_codeforces.cpp) |

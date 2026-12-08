@@ -16,3 +16,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 8 | — | ABC086A - Product | AtCoder | — | math, even/odd | — | [Solution](./01-basics/ABC086A-product_AtCoder.cpp) |
 | 9 | — | ABC081A - Placing Marbles | AtCoder | — | strings, counting | — | [Solution](./01-basics/ABC081A_PlacingMarbles_AtCoder.cpp) |
 | 10 | — | ABC081B - Shift Only | AtCoder | — | arrays, divisibility, minimum | — | [Solution](./02-arrays/ABC081B_ShiftOnly_AtCoder.cpp) |
+| 11 | 08-12-2026 | 112A Petya & Strings | Codeforces | 800 | math, implementation | 1 | [Solution](./01-basics/Petya_and_strings_codeforces.cpp) |

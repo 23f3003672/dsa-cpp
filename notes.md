@@ -54,3 +54,87 @@
 - The cutoff is the score of the `k`-th contestant.
 - Count scores that are positive and at least the cutoff; zero scores never qualify.
 - When the cutoff is `0`, count only the positive scores.
+
+## [Petya and Strings](./01-basics/Petya_and_strings_codeforces.c++)
+
+- Just like digits, comparison can be made among strings using <,>,= operators. In this question, convert the strings to either lowercase or uppercase.
+
+**Why normalize case first?** In ASCII, uppercase letters (65 to 90) come before lowercase (97 to 122). So comparing `"Z"` with `"a"` directly says `"Z" < "a"`, which is wrong for this problem.
+
+No need for an alphabet array or nested loops. Characters already have numeric values (ASCII), so the mapping is built in.
+
+#### `transform` in Detail
+
+```cpp
+transform(start, end, where_to_write, function);
+```
+
+Meaning: "take every element in `[start, end)`, apply `function`, store the result starting at `where_to_write`."
+
+For `transform(a.begin(), a.end(), a.begin(), ::tolower);`:
+
+| Argument | Meaning |
+|---|---|
+| `a.begin()` | Iterator to the first character |
+| `a.end()` | Iterator **one past** the last character (a "done" marker, not a real character) |
+| `a.begin()` (3rd) | Output starts at the beginning of `a`, so it overwrites in place |
+| `::tolower` | The function applied to each character (passed without `()`) |
+
+Trace for `a = "AbS"`: `'A'` becomes `'a'`, `'b'` stays `'b'`, `'S'` becomes `'s'`, giving `"abs"`.
+
+**Iterators** are like pointers to positions in a container. `begin()` and `end()` define a range. Most `<algorithm>` functions use this pattern.
+
+#### The `::` Operator
+
+- `::` is the **scope resolution operator**. It is a single token: **no space** (`: :` is a syntax error).
+- `std::cout` means look inside namespace `std` for `cout`.
+- `::tolower` (nothing on the left) means look in the **global scope**.
+
+**Why `::tolower` and not `tolower` or `std::tolower`?**
+C++ has two `tolower` functions:
+1. `int tolower(int)` from `<cctype>` (what we want)
+2. `template<class charT> charT tolower(charT, const locale&)` from `<locale>`
+
+When both are visible, passing plain `tolower` to `transform` can cause an "unresolved overloaded function type" error. `::tolower` picks the global C version unambiguously. A lambda avoids the issue entirely.
+
+#### `<algorithm>` Cheat Sheet
+
+| Function | Purpose | Example |
+|---|---|---|
+| `sort` | Sort a range, O(n log n) | `sort(v.begin(), v.end());` |
+| `reverse` | Reverse in place | `reverse(s.begin(), s.end());` |
+| `min`, `max` | Smaller/larger of two | `max(a, b)` |
+| `swap` | Swap two values | `swap(x, y);` |
+| `find` | First matching element | `find(v.begin(), v.end(), 5);` |
+| `count` | Count occurrences | `count(s.begin(), s.end(), 'a');` |
+| `binary_search` | Search in a **sorted** range | `binary_search(v.begin(), v.end(), x);` |
+| `lower_bound` / `upper_bound` | First element >= / > value (sorted range) | `lower_bound(v.begin(), v.end(), x);` |
+| `max_element` / `min_element` | Iterator to largest/smallest | `*max_element(v.begin(), v.end());` |
+| `next_permutation` | Next permutation | `next_permutation(v.begin(), v.end());` |
+| `unique` | Remove consecutive duplicates (use after `sort`) | |
+| `transform` | Apply function to each element | what we used |
+
+#### `<cctype>` Cheat Sheet
+
+**Classification** (return nonzero for true, 0 for false):
+
+| Function | True when the character is... |
+|---|---|
+| `isalpha(c)` | a letter |
+| `isdigit(c)` | a digit `0-9` |
+| `isalnum(c)` | a letter or digit |
+| `isupper(c)` | uppercase |
+| `islower(c)` | lowercase |
+| `isspace(c)` | whitespace (space, tab, newline) |
+| `ispunct(c)` | punctuation |
+
+**Conversion:**
+
+| Function | Does |
+|---|---|
+| `tolower(c)` | Lowercase version (unchanged if not an uppercase letter) |
+| `toupper(c)` | Uppercase version |
+
+**Gotchas:**
+1. `tolower`/`toupper` return `int`, not `char`. Printing directly shows a number (e.g. 103). Cast: `cout << (char)tolower(c);`. Assigning into a `char` or string element converts automatically.
+2. They work on **one character at a time**. For a whole string, use a loop or `transform

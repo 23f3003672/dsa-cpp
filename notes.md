@@ -138,3 +138,7 @@ When both are visible, passing plain `tolower` to `transform` can cause an "unre
 **Gotchas:**
 1. `tolower`/`toupper` return `int`, not `char`. Printing directly shows a number (e.g. 103). Cast: `cout << (char)tolower(c);`. Assigning into a `char` or string element converts automatically.
 2. They work on **one character at a time**. For a whole string, use a loop or `transform
+
+## [Theatre Square](./01-basics/1A_TheatreSquare.cpp)
+- Can do it with the ceil approach or the remainder approach. Both are fine and do the same thing
+- The formula for ceil is (x+a-1) which could have been used in this question. Finding the ceil for both m and n separately.

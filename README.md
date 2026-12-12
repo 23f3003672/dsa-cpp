@@ -19,3 +19,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 11 | 08-12-2026 | 112A Petya & Strings | Codeforces | 800 | math, implementation | 1 | [Solution](./01-basics/Petya_and_strings_codeforces.cpp) |
 | 12 | 10-12-2026 | 339A Helpful Maths | Codeforces | 800 | math, implementation | 1 | [Solution](./02-arrays/helpful_maths_codeforces.cpp) |
 | 13 | 11-12-2026 | 1A Theatre Square | Codeforces | 1000 | math, implementation | 1 | [Solution](./01-basics/1A_TheatreSquare.cpp) |
+| 14 | 12-12-2026 | 263A | Codeforces | 1000 | math, implementation | 1 | [Solution](./02-arrays/beautiful_matrix_263A_codeforces.cpp) |

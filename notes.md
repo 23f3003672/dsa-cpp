@@ -142,3 +142,8 @@ When both are visible, passing plain `tolower` to `transform` can cause an "unre
 ## [Theatre Square](./01-basics/1A_TheatreSquare.cpp)
 - Can do it with the ceil approach or the remainder approach. Both are fine and do the same thing
 - The formula for ceil is (x+a-1) which could have been used in this question. Finding the ceil for both m and n separately.
+
+## [Beautiful Matrix](./02-arrays/beautiful_matrix_263A_codeforces.cpp)
+-The idea is to keep track of 1's position while taking the input and using the formula abs(i-2)+abs(j-2) to find the number of steps as (2,2) is the centre
+- <cstdlib> gives abs for int and long long
+- <cmath> gives abs function for double and float also

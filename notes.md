@@ -147,3 +147,7 @@ When both are visible, passing plain `tolower` to `transform` can cause an "unre
 -The idea is to keep track of 1's position while taking the input and using the formula abs(i-2)+abs(j-2) to find the number of steps as (2,2) is the centre
 - <cstdlib> gives abs for int and long long
 - <cmath> gives abs function for double and float also
+
+## [Vanya & Fence](./01-basics/677A_Vanya&Fence_codeforces.cpp)
+- Easy question but just notice the use of ternary operators and how they make the solution short
+- The '?' checks if a>h, if yes then it takes the value 2 else takes 1.

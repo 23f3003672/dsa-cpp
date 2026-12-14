@@ -20,3 +20,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 12 | 10-12-2026 | 339A Helpful Maths | Codeforces | [Solution](./02-arrays/helpful_maths_codeforces.cpp) |
 | 13 | 11-12-2026 | 1A Theatre Square | Codeforces | [Solution](./01-basics/1A_TheatreSquare.cpp) |
 | 14 | 12-12-2026 | 263A Beautiful Matrix | Codeforces | [Solution](./02-arrays/beautiful_matrix_263A_codeforces.cpp) |
+| 15 | 14-12-2026 | 677A Vanya & Fence | Codeforces | [Solution](./01-basics/677A_Vanya&Fence_codeforces.cpp) |

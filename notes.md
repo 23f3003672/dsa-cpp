@@ -151,3 +151,7 @@ When both are visible, passing plain `tolower` to `transform` can cause an "unre
 ## [Vanya & Fence](./01-basics/677A_Vanya&Fence_codeforces.cpp)
 - Easy question but just notice the use of ternary operators and how they make the solution short
 - The '?' checks if a>h, if yes then it takes the value 2 else takes 1.
+
+## [Soldier & Bananas](./01-basics/546A_Soldier_and_bananas_codeforces.cpp)
+- In c++, unsigned range is 2B(16 bits) 0-65535
+- so it is consistent to use long long when there are multiple variables/products

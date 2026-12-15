@@ -21,3 +21,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 13 | 11-12-2026 | 1A Theatre Square | Codeforces | [Solution](./01-basics/1A_TheatreSquare.cpp) |
 | 14 | 12-12-2026 | 263A Beautiful Matrix | Codeforces | [Solution](./02-arrays/beautiful_matrix_263A_codeforces.cpp) |
 | 15 | 14-12-2026 | 677A Vanya & Fence | Codeforces | [Solution](./01-basics/677A_Vanya&Fence_codeforces.cpp) |
+| 16 | 15-12-2026 | 546A Soldier and bananas | Codeforces | [Solution](./01-basics/546A_Soldier_and_bananas_codeforces.cpp) |

@@ -23,3 +23,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 15 | 14-12-2026 | 677A Vanya & Fence | Codeforces | [Solution](./01-basics/677A_Vanya&Fence_codeforces.cpp) |
 | 16 | 15-12-2026 | 546A Soldier and bananas | Codeforces | [Solution](./01-basics/546A_Soldier_and_bananas_codeforces.cpp) |
 | 17 | 16-12-2026 | 266A Stones on the Table | Codeforces | [Solution](./01-basics/266A_stonesOnTheTable_codeforces.cpp) |
+| 18 | 18-12-2026 | ABC087B Coins | AtCoder | [Solution](./01-basics/ABC087B_Coins_AtCoder.cpp) |

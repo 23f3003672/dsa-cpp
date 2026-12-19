@@ -155,3 +155,8 @@ When both are visible, passing plain `tolower` to `transform` can cause an "unre
 ## [Soldier & Bananas](./01-basics/546A_Soldier_and_bananas_codeforces.cpp)
 - In c++, unsigned range is 2B(16 bits) 0-65535
 - so it is consistent to use long long when there are multiple variables/products
+
+## [118A String Tasks](./01-basics/118A_StringTask_codeforces.cpp)
+-remove_if shuffles the letters I keep to the front and returns where they stop. It does not shorten the string.
+-erase(marker, s.end()) throws away everything from the marker to the end.
+-Together: shuffle the keepers left, then cut off the extra end.

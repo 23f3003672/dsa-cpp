@@ -25,3 +25,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 17 | 16-12-2026 | 266A Stones on the Table | Codeforces | [Solution](./01-basics/266A_stonesOnTheTable_codeforces.cpp) |
 | 18 | 18-12-2026 | ABC087B Coins | AtCoder | [Solution](./01-basics/ABC087B_Coins_AtCoder.cpp) |
 | 19 | 19-12-2026 | 118A String Task | Codeforces | [Solution](./01-basics/118A_StringTask_codeforces.cpp) |
+| 20 | 21-12-2026 | 69A Young Physicist | Codeforces | [Solution](./01-basics/69A_YoungPhysicist_codeforces.cpp) |

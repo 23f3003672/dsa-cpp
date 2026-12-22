@@ -26,3 +26,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 18 | 18-12-2026 | ABC087B Coins | AtCoder | [Solution](./01-basics/ABC087B_Coins_AtCoder.cpp) |
 | 19 | 19-12-2026 | 118A String Task | Codeforces | [Solution](./01-basics/118A_StringTask_codeforces.cpp) |
 | 20 | 21-12-2026 | 69A Young Physicist | Codeforces | [Solution](./01-basics/69A_YoungPhysicist_codeforces.cpp) |
+| 21 | 22-12-2026 | ABC083B Some Sums | AtCoder | [Solution](./01-basics/ABC083B_SomeSums_AtCoder.cpp) |

@@ -170,3 +170,11 @@ cin >> x reads negative numbers correctly, and += of a negative number subtracts
 -Write a condition fully: sumX == 0 && sumY == 0 && sumZ == 0. Don't write cout << sumX == 0 && ..., and variable names can't contain spaces (sumX, not sum X).
 -No prompt text like "Enter x". Extra output gives Wrong Answer.
 -Time O(n), space O(1).
+
+## [734A Anton and Danik](./01-basics/734A_Anton&Danik_codeforces.cpp)
+- Purpose: counts how many elements in a range are equal to a given value.
+- Purpose: counts how many elements in a range are equal to a given value.
+- The range is [first, last): first is included, last is not.
+- It returns an integer count, and 0 if there are no matches.
+- count_if: counts elements that satisfy a condition.
+count_if(v.begin(), v.end(), [](int x) { return x % 2 == 0; });   // 3 evens

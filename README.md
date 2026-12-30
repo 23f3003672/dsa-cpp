@@ -28,3 +28,4 @@ Question-by-question takeaways are in [notes.md](./notes.md).
 | 20 | 21-12-2026 | 69A Young Physicist | Codeforces | [Solution](./01-basics/69A_YoungPhysicist_codeforces.cpp) |
 | 21 | 22-12-2026 | ABC083B Some Sums | AtCoder | [Solution](./01-basics/ABC083B_SomeSums_AtCoder.cpp) |
 | 22 | 28-12-2026 | 734A Anton & Danik | Codeforces | [Solution](./01-basics/734A_Anton&Danik_codeforces.cpp) |
+| 23 | 30-12-2026 | 791A Bear & Big Brother | Codeforces | [Solution](./01-basics/791A_Bear&BigBrother_codeforces.cpp) |
